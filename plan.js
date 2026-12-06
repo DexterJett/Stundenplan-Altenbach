@@ -11,7 +11,6 @@
   "use strict";
 
   const PEOPLE = [
-    { id: "alex", name: "Alex" },
     { id: "miki", name: "Miki" },
     { id: "seferina", name: "Seferina" },
   ];
