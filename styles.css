@@ -152,7 +152,6 @@ h1 {
   background: var(--p);
 }
 
-[data-person="alex"] { --p: #155e59; --p-soft: #e5f3f1; }
 [data-person="miki"] { --p: #9a4514; --p-soft: #f8ecdf; }
 [data-person="seferina"] { --p: #7a3450; --p-soft: #f7e8ee; }
 
